@@ -4,32 +4,32 @@ class Koinon < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/rwcii/koinon/releases/download/v0.13.10"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "835114e0938c4d81c3f5156708d0413e51fa2991aac142a5655c98b052993a68"
-    sha256 cellar: :any_skip_relocation, monterey: "ecb296ffd53b39c4fe7e6e9aaf73cbb3a43331d8cd49e29f5ab509f327720837"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "3f52ea1bacb714f64d4bacf0cba241cc57a9be5c8e4cec46fceacb308ce9dff7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "3788b0c39a73d34280bc7257ca5999b51f6491e8bb763a74b066373cdb207c60"
+    root_url "https://github.com/rwcii/koinon/releases/download/v0.13.11"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "4d6b0ba8f05c5e9acd60b1aa58a1a1839b6bbf1fa05e64d447278e5c2871f41a"
+    sha256 cellar: :any_skip_relocation, monterey: "b27845f4d39ce6b2ae010302a2c88cdbfeff2d7efd3fe5a488940c0b7533344e"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "4eeef443aa3b1e471bc8593265827e1c2a5b365d4d9b9341a845fea9548c955a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "0b4d0e2b576c35e6e8615a4e6759a3043ff850a39b495cdb77dc73ab6ebb8b35"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/rwcii/koinon/releases/download/v0.13.10/koinon-darwin-arm64"
-      sha256 "1e12ba59b0d6ccdfde93652252b4310fcb38456d38d2fd681e39eec7efb773f9"
+      url "https://github.com/rwcii/koinon/releases/download/v0.13.11/koinon-darwin-arm64"
+      sha256 "df3ec80ece5369765087b48d48f7cccecdaf1a96494eedc596277c568c677576"
     end
     on_intel do
-      url "https://github.com/rwcii/koinon/releases/download/v0.13.10/koinon-darwin-amd64"
-      sha256 "cdaa666d3fc6e7c0fbdb91f59737fabc87d544cb0159b143f9a2e5ef41b12a64"
+      url "https://github.com/rwcii/koinon/releases/download/v0.13.11/koinon-darwin-amd64"
+      sha256 "7d7379a6e894fa8e332805422a86065f37177ad418073252c78c42c2e07f94b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rwcii/koinon/releases/download/v0.13.10/koinon-linux-arm64"
-      sha256 "4ce82828deb1ec997f735a52ed667229dfc69ea576cc1c5513f95a527bbc294c"
+      url "https://github.com/rwcii/koinon/releases/download/v0.13.11/koinon-linux-arm64"
+      sha256 "655002cef393691a9d98676670677820d1c8ea37626e3785667afbde00201c38"
     end
     on_intel do
-      url "https://github.com/rwcii/koinon/releases/download/v0.13.10/koinon-linux-amd64"
-      sha256 "04832cfe198090b6da7744ff6e95cbcb283dc2cfabe12aff09d314108893cabd"
+      url "https://github.com/rwcii/koinon/releases/download/v0.13.11/koinon-linux-amd64"
+      sha256 "eb87dda60e8d91ee21c5fcf4c8fe533b42059b9e0a7ee6e1093fc4625461e3d2"
     end
   end
 
